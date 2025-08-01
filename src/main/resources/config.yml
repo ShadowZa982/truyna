@@ -1,0 +1,36 @@
+settings:
+  min-random-delay: 10800  # giây, tương đương 3 giờ
+  max-random-delay: 21600  # tối đa 6 giờ
+  wanted-time: 3600        # 1 giờ truy nã
+  random-time: 120
+
+reward:
+  type: vault
+  amount: 10000
+
+# config.yml
+wanted:
+  duration: 600 # đơn vị: giây
+
+entity:
+  location:
+    world: "world"
+    x: 0
+    y: 100
+    z: 0
+  hologram-lines:
+    - "&c⚠ TRUY NÃ ⚠"
+    - "&e%player%"
+    - "&fPhần thưởng: &6%reward%"
+    - "&7Thời gian còn lại: %time%"
+
+sound:
+  start: "ENTITY_WITHER_SPAWN"
+  kill: "ENTITY_PLAYER_LEVELUP"
+  warning: "BLOCK_NOTE_BLOCK_PLING"
+
+messages:
+  start: "&c[Truy Nã] &e%player% đang bị truy nã với phần thưởng &6%reward%!"
+  end: "&a[Truy Nã] &a%killer% đã hạ gục %player% và nhận được &6%reward%!"
+  no_target: "&7Hiện không có người nào bị truy nã."
+  already_targeted: "&cHiện đã có người đang bị truy nã!"

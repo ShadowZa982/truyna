@@ -1,0 +1,21 @@
+name: ViaEcoTruyNa
+version: '1.0'
+main: org.kazamistudio.truyna.Truyna
+api-version: '1.20'
+load: POSTWORLD
+authors: [ Kazami Studio ]
+description: Plugin với đầy đủ các chức năng mở rộng mà bạn có thể tuỳ biến cao
+
+depend: [Vault, Citizens]
+softdepend: [PlaceholderAPI]
+
+commands:
+  truyna:
+    description: Quản lý truy nã
+    usage: /truyna <player>|reload|setspawn|random
+    permission: truyna.admin
+
+permissions:
+  truyna.admin:
+    description: Cho phép sử dụng các lệnh quản trị
+    default: op
